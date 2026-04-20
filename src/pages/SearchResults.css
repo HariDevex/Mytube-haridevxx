@@ -1,0 +1,37 @@
+.search-results {
+  margin-left: 240px;
+  margin-top: 56px;
+  min-height: calc(100vh - 56px);
+  background: #0f0f0f;
+}
+
+.search-header {
+  padding: 24px 24px 0;
+}
+
+.search-header h2 {
+  color: white;
+  font-size: 20px;
+  margin: 0;
+}
+
+.no-results {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  color: #aaaaaa;
+  font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+  .search-results {
+    margin-left: 72px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-results {
+    margin-left: 0;
+  }
+}

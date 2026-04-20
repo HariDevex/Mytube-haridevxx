@@ -1,0 +1,155 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 56px;
+  background: #0f0f0f;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #ff0000;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.search-container {
+  display: flex;
+  flex: 1;
+  max-width: 640px;
+  margin: 0 40px;
+}
+
+.search-input {
+  flex: 1;
+  height: 40px;
+  padding: 0 16px;
+  background: #121212;
+  border: 1px solid #303030;
+  border-right: none;
+  border-radius: 20px 0 0 20px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #1c62b9;
+}
+
+.search-input::placeholder {
+  color: #9ca3a8;
+}
+
+.search-button {
+  width: 64px;
+  height: 40px;
+  background: #222222;
+  border: 1px solid #303030;
+  border-radius: 0 20px 20px 0;
+  color: #9ca3a8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button:hover {
+  background: #303030;
+  color: white;
+}
+
+.search-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.create-button,
+.notification-button {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-button:hover,
+.notification-button:hover {
+  background: #272727;
+}
+
+.create-button svg,
+.notification-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #3dbdb9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f0f0f;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .search-container {
+    max-width: 200px;
+    margin: 0 16px;
+  }
+
+  .logo-text {
+    display: none;
+  }
+
+  .create-button,
+  .notification-button {
+    display: none;
+  }
+}
