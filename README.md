@@ -2,7 +2,7 @@
 
 A YouTube clone built with React, featuring a modern dark-themed interface with real video playback capabilities.
 
-![Mytube](./screenshot.png)
+<img width="1909" height="963" alt="mytube" src="https://github.com/user-attachments/assets/9c8d5ce4-07e1-424c-baec-99d8c5647752" />
 
 ## Features
 
