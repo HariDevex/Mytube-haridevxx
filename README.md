@@ -1,16 +1,91 @@
-# React + Vite
+# Mytube 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A YouTube clone built with React, featuring a modern dark-themed interface with real video playback capabilities.
 
-Currently, two official plugins are available:
+![Mytube](./screenshot.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Video Feed** - Browse videos in a responsive grid layout with category filtering
+- **Video Player** - Full-featured player with controls and related videos
+- **Search** - Search videos by title, description, or channel name
+- **Responsive Design** - Works seamlessly on desktop, tablet, and mobile
+- **Dark Theme** - YouTube-inspired dark UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **React 18** - UI library
+- **Vite** - Build tool
+- **React Router** - Client-side routing
+- **CSS** - Custom styling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/HariDevex/Mytube-haridevxx.git
+cd Mytube-haridevxx
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Deploy to Vercel
+
+```bash
+npx vercel --prod
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Header.jsx       # Top navigation bar with search
+│   ├── Sidebar.jsx      # Left navigation menu
+│   ├── VideoCard.jsx    # Video thumbnail component
+│   └── VideoGrid.jsx    # Grid layout for videos
+├── pages/
+│   ├── Home.jsx         # Main video feed
+│   ├── VideoPlayer.jsx  # Video watch page
+│   └── SearchResults.jsx
+├── data/
+│   └── mockVideos.js    # Sample video data
+├── App.jsx              # Main app with routing
+├── App.css              # Global styles
+└── main.jsx             # Entry point
+```
+
+## Demo Content
+
+The app includes real sample videos from:
+- [Blender Foundation](https://www.blender.org/) - Big Buck Bunny, Elephants Dream, Sintel, Tears of Steel
+- [Google Sample Videos](https://commondatastorage.googleapis.com/gtv-videos-bucket/) - Test videos
+
+## Live Demo
+
+🔗 [https://mytube-zeta-ten.vercel.app](https://mytube-zeta-ten.vercel.app)
+
+## License
+
+MIT License - feel free to use this project for learning and development.
+
+---
+
+Built with ❤️ using React
